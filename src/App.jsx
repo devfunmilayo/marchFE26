@@ -106,7 +106,7 @@ import { Formik } from 'formik';
 import Formikk from './Pages/Formikk';
 import StudentsAdd from './Pages/StudentsAdd';
 import Login from './Pages/Login';
-import Registered from './Pages/registered';
+import Signup from './Pages/Signup';
 import AuthGuard from './auth/AuthGuard';
 import Cookies from 'universal-cookie';
 
@@ -120,7 +120,7 @@ const App = () => {
       { <Navbar /> }
       <Routes>
          <Route path="/Login" element={<Login />} />
-         <Route path="/registered" element={<Registered />} />
+         <Route path="/signup" element={<Signup />} />
         <Route element={<AuthGuard isAuth={isAuth}/>}>
           <Route index element={<Home />} />
         <Route path="/sp-contacts" element={<Contacts />} />

@@ -3,7 +3,7 @@ import { useFormik } from "formik";
 import React, { useState } from "react";
 import * as yup from "yup";
 
-const Registered = () => {
+const Signup = () => {
     const [image, setimage] = useState(null)
 
 
@@ -139,4 +139,4 @@ let formik = useFormik({
     </div>
   );
 };
-export default Registered;
+export default Signup;

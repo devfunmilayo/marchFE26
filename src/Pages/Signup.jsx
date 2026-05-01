@@ -34,7 +34,7 @@ let formik = useFormik({
     onSubmit: async(values) => {
         console.log(values);
         try {
-            const response = await axios.post("http://localhost:4005/api/v1/addUserToDB", 
+            const response = await axios.post("https://marchbe26-m1c9.onrender.com/api/v1/addUserToDB", 
               {...values, profileImage:image})
             console.log(response.data);
             console.log(response.status);

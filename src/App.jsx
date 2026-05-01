@@ -148,5 +148,5 @@ const App = () => {
     </>
   );
 };
-//login landing, register
+
 export default App;
